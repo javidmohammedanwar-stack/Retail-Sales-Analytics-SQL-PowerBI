@@ -1,0 +1,15 @@
+const fs=require('node:fs'), assert=require('node:assert/strict'),vm=require('node:vm'),path=require('node:path');
+const root=path.resolve(__dirname,'..'),html=fs.readFileSync(path.join(root,'dashboard.html'),'utf8'),code=html.match(/<script>([\s\S]*?)<\/script>/)[1];
+const nodes=new Map();
+const get=id=>{if(!nodes.has(id))nodes.set(id,{value:'',textContent:'',innerHTML:'',options:[],addEventListener(_,fn){this.fn=fn},append(x){this.options.push(x)}});return nodes.get(id)};
+const ctx=vm.createContext({document:{getElementById:get,createElement:()=>({})},Intl});
+vm.runInContext(code,ctx);
+const metrics=JSON.parse(fs.readFileSync(path.join(root,'results/metrics.json'),'utf8')).overview.rows[0];
+const baseline=vm.runInContext('aggregate(DATA)',ctx);
+assert.equal(baseline.rev,metrics.revenue_paise);assert.equal(baseline.profit,metrics.profit_paise);assert.equal(baseline.count,metrics.orders);
+assert.equal(get('orders').textContent,'2,400');assert.equal(get('margin').textContent,'34.55%');assert.ok(get('trend').innerHTML.includes('polyline'));
+get('year').value='2026';get('year').fn();assert.equal(get('revenue').textContent,new Intl.NumberFormat('en-IN',{style:'currency',currency:'INR',maximumFractionDigits:0}).format(2713901.25));
+get('reset').fn();get('category').value='Electronics';get('category').fn();assert.equal(get('orders').textContent,'1,057');
+get('category').value='NOT PRESENT';get('category').fn();assert.equal(get('margin').textContent,'—');assert.ok(get('trend').innerHTML.includes('No matching sales'));
+get('reset').fn();assert.equal(get('orders').textContent,'2,400');
+console.log('Dashboard logic checks: baseline, year/category filter, empty result, reset passed. DOM stub only; not a browser visual test.');
