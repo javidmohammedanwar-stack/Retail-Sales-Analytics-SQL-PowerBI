@@ -1,0 +1,9 @@
+market_id,region,channel
+M01,North,Online
+M02,North,Store
+M03,South,Online
+M04,South,Store
+M05,East,Online
+M06,East,Store
+M07,West,Online
+M08,West,Store

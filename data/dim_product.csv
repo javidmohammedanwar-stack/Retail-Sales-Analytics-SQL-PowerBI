@@ -1,0 +1,10 @@
+product_id,product,category,price_paise,cost_paise
+P01,Wireless mouse,Electronics,89900,52000
+P02,USB-C hub,Electronics,159900,105000
+P03,Desk lamp,Home & Office,129900,72000
+P04,Laptop stand,Home & Office,99900,54000
+P05,Notebook set,Stationery,34900,15000
+P06,Pen set,Stationery,24900,11000
+P07,Headphones,Electronics,199900,141000
+P08,Storage organizer,Home & Office,64900,32000
+P09,Planner,Stationery,44900,19000
