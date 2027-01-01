@@ -1,0 +1,10 @@
+// Create each measure separately using New measure. Rename imported tables exactly as documented.
+Revenue = DIVIDE(SUM(fact_sales[net_paise]), 100)
+Gross Sales = DIVIDE(SUM(fact_sales[gross_paise]), 100)
+Discount = DIVIDE(SUM(fact_sales[discount_paise]), 100)
+Cost = DIVIDE(SUM(fact_sales[cost_paise]), 100)
+Gross Profit = [Revenue] - [Cost]
+Gross Margin = DIVIDE([Gross Profit], [Revenue])
+Orders = DISTINCTCOUNT(fact_sales[order_id])
+Units = SUM(fact_sales[units])
+Average Order Value = DIVIDE([Revenue], [Orders])

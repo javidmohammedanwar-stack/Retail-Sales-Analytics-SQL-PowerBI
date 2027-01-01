@@ -1,0 +1,7 @@
+{
+  "name": "Midnight teal - sales analytics",
+  "dataColors": ["#137C80", "#D99B3C", "#375A7F", "#BD6351", "#75899E", "#62A897"],
+  "background": "#F3F6F8",
+  "foreground": "#162739",
+  "tableAccent": "#137C80"
+}
