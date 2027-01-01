@@ -1,0 +1,13 @@
+region,category,revenue_paise,category_rank
+East,Electronics,38675095,1
+East,Home & Office,27740390,2
+East,Stationery,10005885,3
+North,Electronics,60183565,1
+North,Home & Office,33592450,2
+North,Stationery,14533485,3
+South,Electronics,91944865,1
+South,Home & Office,66666190,2
+South,Stationery,22969970,3
+West,Electronics,64515720,1
+West,Home & Office,41701145,2
+West,Stationery,12645235,3

@@ -1,0 +1,458 @@
+{
+  "overview": {
+    "columns": [
+      "orders",
+      "lines",
+      "units",
+      "gross_paise",
+      "discount_paise",
+      "revenue_paise",
+      "cost_paise",
+      "profit_paise",
+      "margin_pct",
+      "aov_paise"
+    ],
+    "rows": [
+      {
+        "orders": 2400,
+        "lines": 3551,
+        "units": 5713,
+        "gross_paise": 538658700,
+        "discount_paise": 53484705,
+        "revenue_paise": 485173995,
+        "cost_paise": 317538000,
+        "profit_paise": 167635995,
+        "margin_pct": 34.55,
+        "aov_paise": 202155.83
+      }
+    ]
+  },
+  "monthly": {
+    "columns": [
+      "year_month",
+      "orders",
+      "revenue_paise",
+      "profit_paise"
+    ],
+    "rows": [
+      {
+        "year_month": "2025-01",
+        "orders": 80,
+        "revenue_paise": 16344270,
+        "profit_paise": 5371270
+      },
+      {
+        "year_month": "2025-02",
+        "orders": 78,
+        "revenue_paise": 16430000,
+        "profit_paise": 5673000
+      },
+      {
+        "year_month": "2025-03",
+        "orders": 88,
+        "revenue_paise": 17557985,
+        "profit_paise": 6091985
+      },
+      {
+        "year_month": "2025-04",
+        "orders": 90,
+        "revenue_paise": 17012570,
+        "profit_paise": 6261570
+      },
+      {
+        "year_month": "2025-05",
+        "orders": 75,
+        "revenue_paise": 14735275,
+        "profit_paise": 4841275
+      },
+      {
+        "year_month": "2025-06",
+        "orders": 68,
+        "revenue_paise": 15952495,
+        "profit_paise": 5552495
+      },
+      {
+        "year_month": "2025-07",
+        "orders": 67,
+        "revenue_paise": 12624265,
+        "profit_paise": 4394265
+      },
+      {
+        "year_month": "2025-08",
+        "orders": 75,
+        "revenue_paise": 14783630,
+        "profit_paise": 5251630
+      },
+      {
+        "year_month": "2025-09",
+        "orders": 71,
+        "revenue_paise": 12417670,
+        "profit_paise": 4279670
+      },
+      {
+        "year_month": "2025-10",
+        "orders": 135,
+        "revenue_paise": 25901640,
+        "profit_paise": 8963640
+      },
+      {
+        "year_month": "2025-11",
+        "orders": 110,
+        "revenue_paise": 23430670,
+        "profit_paise": 7950670
+      },
+      {
+        "year_month": "2025-12",
+        "orders": 140,
+        "revenue_paise": 26593400,
+        "profit_paise": 9047400
+      },
+      {
+        "year_month": "2026-01",
+        "orders": 103,
+        "revenue_paise": 22846690,
+        "profit_paise": 7753690
+      },
+      {
+        "year_month": "2026-02",
+        "orders": 94,
+        "revenue_paise": 23436995,
+        "profit_paise": 7951995
+      },
+      {
+        "year_month": "2026-03",
+        "orders": 97,
+        "revenue_paise": 19675860,
+        "profit_paise": 6677860
+      },
+      {
+        "year_month": "2026-04",
+        "orders": 97,
+        "revenue_paise": 21157325,
+        "profit_paise": 7156325
+      },
+      {
+        "year_month": "2026-05",
+        "orders": 97,
+        "revenue_paise": 19754500,
+        "profit_paise": 6843500
+      },
+      {
+        "year_month": "2026-06",
+        "orders": 95,
+        "revenue_paise": 18209825,
+        "profit_paise": 6576825
+      },
+      {
+        "year_month": "2026-07",
+        "orders": 85,
+        "revenue_paise": 17538355,
+        "profit_paise": 6208355
+      },
+      {
+        "year_month": "2026-08",
+        "orders": 95,
+        "revenue_paise": 17954000,
+        "profit_paise": 6265000
+      },
+      {
+        "year_month": "2026-09",
+        "orders": 102,
+        "revenue_paise": 23800765,
+        "profit_paise": 8143765
+      },
+      {
+        "year_month": "2026-10",
+        "orders": 147,
+        "revenue_paise": 28363050,
+        "profit_paise": 10039050
+      },
+      {
+        "year_month": "2026-11",
+        "orders": 163,
+        "revenue_paise": 29372130,
+        "profit_paise": 10214130
+      },
+      {
+        "year_month": "2026-12",
+        "orders": 148,
+        "revenue_paise": 29280630,
+        "profit_paise": 10126630
+      }
+    ]
+  },
+  "regions": {
+    "columns": [
+      "region",
+      "orders",
+      "revenue_paise",
+      "profit_paise",
+      "margin_pct"
+    ],
+    "rows": [
+      {
+        "region": "South",
+        "orders": 899,
+        "revenue_paise": 181581025,
+        "profit_paise": 63567025,
+        "margin_pct": 35.01
+      },
+      {
+        "region": "West",
+        "orders": 569,
+        "revenue_paise": 118862100,
+        "profit_paise": 40115100,
+        "margin_pct": 33.75
+      },
+      {
+        "region": "North",
+        "orders": 541,
+        "revenue_paise": 108309500,
+        "profit_paise": 36876500,
+        "margin_pct": 34.05
+      },
+      {
+        "region": "East",
+        "orders": 391,
+        "revenue_paise": 76421370,
+        "profit_paise": 27077370,
+        "margin_pct": 35.43
+      }
+    ]
+  },
+  "categories": {
+    "columns": [
+      "category",
+      "orders",
+      "revenue_paise",
+      "profit_paise",
+      "margin_pct"
+    ],
+    "rows": [
+      {
+        "category": "Electronics",
+        "orders": 1057,
+        "revenue_paise": 255319245,
+        "profit_paise": 67341245,
+        "margin_pct": 26.38
+      },
+      {
+        "category": "Home & Office",
+        "orders": 1084,
+        "revenue_paise": 169700175,
+        "profit_paise": 68872175,
+        "margin_pct": 40.58
+      },
+      {
+        "category": "Stationery",
+        "orders": 1081,
+        "revenue_paise": 60154575,
+        "profit_paise": 31422575,
+        "margin_pct": 52.24
+      }
+    ]
+  },
+  "channels": {
+    "columns": [
+      "channel",
+      "orders",
+      "revenue_paise",
+      "profit_paise"
+    ],
+    "rows": [
+      {
+        "channel": "Online",
+        "orders": 1345,
+        "revenue_paise": 274757415,
+        "profit_paise": 95392415
+      },
+      {
+        "channel": "Store",
+        "orders": 1055,
+        "revenue_paise": 210416580,
+        "profit_paise": 72243580
+      }
+    ]
+  },
+  "products": {
+    "columns": [
+      "product",
+      "category",
+      "units",
+      "revenue_paise",
+      "profit_paise"
+    ],
+    "rows": [
+      {
+        "product": "Headphones",
+        "category": "Electronics",
+        "units": 610,
+        "revenue_paise": 109785080,
+        "profit_paise": 23775080
+      },
+      {
+        "product": "USB-C hub",
+        "category": "Electronics",
+        "units": 672,
+        "revenue_paise": 96619575,
+        "profit_paise": 26059575
+      },
+      {
+        "product": "Desk lamp",
+        "category": "Home & Office",
+        "units": 617,
+        "revenue_paise": 72360795,
+        "profit_paise": 27936795
+      },
+      {
+        "product": "Laptop stand",
+        "category": "Home & Office",
+        "units": 670,
+        "revenue_paise": 60414525,
+        "profit_paise": 24234525
+      },
+      {
+        "product": "Wireless mouse",
+        "category": "Electronics",
+        "units": 604,
+        "revenue_paise": 48914590,
+        "profit_paise": 17506590
+      },
+      {
+        "product": "Storage organizer",
+        "category": "Home & Office",
+        "units": 632,
+        "revenue_paise": 36924855,
+        "profit_paise": 16700855
+      },
+      {
+        "product": "Planner",
+        "category": "Stationery",
+        "units": 634,
+        "revenue_paise": 25617695,
+        "profit_paise": 13571695
+      },
+      {
+        "product": "Notebook set",
+        "category": "Stationery",
+        "units": 668,
+        "revenue_paise": 20927785,
+        "profit_paise": 10907785
+      },
+      {
+        "product": "Pen set",
+        "category": "Stationery",
+        "units": 606,
+        "revenue_paise": 13609095,
+        "profit_paise": 6943095
+      }
+    ]
+  },
+  "year_comparison": {
+    "columns": [
+      "year",
+      "revenue_paise",
+      "profit_paise",
+      "previous_revenue_paise",
+      "revenue_yoy_pct"
+    ],
+    "rows": [
+      {
+        "year": 2025,
+        "revenue_paise": 213783870,
+        "profit_paise": 73678870,
+        "previous_revenue_paise": null,
+        "revenue_yoy_pct": null
+      },
+      {
+        "year": 2026,
+        "revenue_paise": 271390125,
+        "profit_paise": 93957125,
+        "previous_revenue_paise": 213783870,
+        "revenue_yoy_pct": 26.95
+      }
+    ]
+  },
+  "regional_rank": {
+    "columns": [
+      "region",
+      "category",
+      "revenue_paise",
+      "category_rank"
+    ],
+    "rows": [
+      {
+        "region": "East",
+        "category": "Electronics",
+        "revenue_paise": 38675095,
+        "category_rank": 1
+      },
+      {
+        "region": "East",
+        "category": "Home & Office",
+        "revenue_paise": 27740390,
+        "category_rank": 2
+      },
+      {
+        "region": "East",
+        "category": "Stationery",
+        "revenue_paise": 10005885,
+        "category_rank": 3
+      },
+      {
+        "region": "North",
+        "category": "Electronics",
+        "revenue_paise": 60183565,
+        "category_rank": 1
+      },
+      {
+        "region": "North",
+        "category": "Home & Office",
+        "revenue_paise": 33592450,
+        "category_rank": 2
+      },
+      {
+        "region": "North",
+        "category": "Stationery",
+        "revenue_paise": 14533485,
+        "category_rank": 3
+      },
+      {
+        "region": "South",
+        "category": "Electronics",
+        "revenue_paise": 91944865,
+        "category_rank": 1
+      },
+      {
+        "region": "South",
+        "category": "Home & Office",
+        "revenue_paise": 66666190,
+        "category_rank": 2
+      },
+      {
+        "region": "South",
+        "category": "Stationery",
+        "revenue_paise": 22969970,
+        "category_rank": 3
+      },
+      {
+        "region": "West",
+        "category": "Electronics",
+        "revenue_paise": 64515720,
+        "category_rank": 1
+      },
+      {
+        "region": "West",
+        "category": "Home & Office",
+        "revenue_paise": 41701145,
+        "category_rank": 2
+      },
+      {
+        "region": "West",
+        "category": "Stationery",
+        "revenue_paise": 12645235,
+        "category_rank": 3
+      }
+    ]
+  }
+}
